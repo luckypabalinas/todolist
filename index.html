@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To do List</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="nav-container">
+        <div class="nav-section">
+          <h1>My task</h1>
+          <button class="darkBtn">
+            <i class="fa-solid fa-moon"></i>
+            <i class="fa-solid fa-sun"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <div class="input-container">
+        <div class="input-section">
+          <input type="text" class="input" placeholder="Add new task..." />
+          <button class="addBtn">Add</button>
+        </div>
+      </div>
+
+      <div class="warning-container">
+        <div class="warning-section">
+          <p>Please input task!</p>
+        </div>
+      </div>
+
+      <div class="task-container">
+        <div class="task-section"></div>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
